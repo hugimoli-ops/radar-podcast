@@ -1,12 +1,10 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-11-29T20:14:51+00:00",
+  "actualizado": "2026-11-29T20:18:22+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 6,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Reserva Federal": "HTTPError: HTTP Error 404: Not Found",
-    "Crunchbase News": "HTTPError: HTTP Error 504: Gateway Timeout",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
@@ -18,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 5,
+    "enviados": 3,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 5,
+    "fotos": 3,
     "fotos_fallidas": 0
   }
 }
