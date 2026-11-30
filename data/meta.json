@@ -1,19 +1,17 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-11-30T21:30:42+00:00",
+  "actualizado": "2026-11-30T21:34:14+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 7,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 0,
+    "traducidas": 5,
     "error_traductor": "",
     "clave": "sí"
   },
