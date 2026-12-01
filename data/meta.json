@@ -1,12 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T13:04:41+00:00",
+  "actualizado": "2026-12-01T13:08:46+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 21,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 22,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
     "peticiones": 2,
@@ -17,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 17,
+    "enviados": 18,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 17,
+    "fotos": 18,
     "fotos_fallidas": 0
   }
 }
