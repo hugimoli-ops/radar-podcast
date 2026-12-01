@@ -1,12 +1,10 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T14:35:54+00:00",
+  "actualizado": "2026-12-01T14:39:27+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 12,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 5,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Reserva Federal": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
@@ -18,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 2,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 10,
+    "fotos": 2,
     "fotos_fallidas": 0
   }
 }
