@@ -1,25 +1,30 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T15:58:56+00:00",
+  "actualizado": "2026-12-01T16:03:28+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 15,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 24,
+  "fuentes_ok": 72,
   "fuentes_fallidas": {
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "Google News: activistas y participaciones": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: Anthropic y Claude": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: grados nuevos": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 2,
-    "errores": 0,
-    "ultimo_error": "",
-    "traducidas": 0,
+    "peticiones": 3,
+    "errores": 1,
+    "ultimo_error": "ValueError: gemini-3.5-flash-lite: HTTP Error 503: Service Unavailable [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n] | gemini-flash-lite-latest: HTTP Error 503: Service Unavailable [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",",
+    "traducidas": 10,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 14,
+    "enviados": 23,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 14,
+    "fotos": 23,
     "fotos_fallidas": 0
   }
 }
