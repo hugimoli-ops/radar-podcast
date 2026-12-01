@@ -1,18 +1,16 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T15:17:35+00:00",
+  "actualizado": "2026-12-01T15:21:45+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 14,
-  "fuentes_ok": 73,
+  "nuevas_en_esta_ronda": 12,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
-    "Google News: movimientos extremos": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google DeepMind": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: becas y PAU": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
+    "The Information (titulares)": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -20,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 11,
+    "enviados": 10,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 11,
+    "fotos": 10,
     "fotos_fallidas": 0
   }
 }
