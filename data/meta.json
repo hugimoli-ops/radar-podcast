@@ -1,14 +1,16 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T04:08:09+00:00",
+  "actualizado": "2026-12-01T04:12:01+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 6,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 13,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "Google News: cartas (TCG)": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: Unizar": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 2,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -16,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 13,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 13,
     "fotos_fallidas": 0
   }
 }
