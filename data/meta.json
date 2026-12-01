@@ -1,8 +1,8 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T22:33:30+00:00",
+  "actualizado": "2026-12-01T22:36:59+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
+  "nuevas_en_esta_ronda": 2,
   "fuentes_ok": 77,
   "fuentes_fallidas": {
     "ESA": "HTTPError: HTTP Error 404: Not Found"
@@ -11,15 +11,15 @@
     "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 5,
+    "traducidas": 1,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 5,
+    "enviados": 1,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 5,
+    "fotos": 1,
     "fotos_fallidas": 0
   }
 }
