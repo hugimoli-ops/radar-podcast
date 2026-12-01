@@ -1,14 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-01T12:33:56+00:00",
+  "actualizado": "2026-12-01T12:37:35+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 22,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 15,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
+    "Google News: famosos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -16,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 17,
+    "enviados": 9,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 17,
+    "fotos": 9,
     "fotos_fallidas": 0
   }
 }
