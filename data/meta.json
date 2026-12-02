@@ -1,6 +1,6 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T18:00:54+00:00",
+  "actualizado": "2026-12-02T18:04:47+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 11,
   "fuentes_ok": 77,
@@ -11,7 +11,7 @@
     "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 0,
+    "traducidas": 1,
     "error_traductor": "",
     "clave": "sí"
   },
