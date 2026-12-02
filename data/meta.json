@@ -1,16 +1,14 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T13:59:16+00:00",
+  "actualizado": "2026-12-02T14:03:23+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 20,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
-    "PlayStation Blog": "TimeoutError: The read operation timed out",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 2,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -18,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 17,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 17,
     "fotos_fallidas": 0
   }
 }
