@@ -1,14 +1,19 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T12:12:47+00:00",
+  "actualizado": "2026-12-02T12:17:12+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 12,
-  "fuentes_ok": 77,
+  "fuentes_ok": 72,
   "fuentes_fallidas": {
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "Google News: planes en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: becas y PAU": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -16,10 +21,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 11,
-    "errores": 0,
-    "ultimo_error": "",
-    "fotos": 11,
-    "fotos_fallidas": 0
+    "enviados": 7,
+    "errores": 1,
+    "ultimo_error": "sendMessage URLError: <urlopen error [Errno 104] Connection reset by peer>  · ",
+    "fotos": 7,
+    "fotos_fallidas": 1
   }
 }
