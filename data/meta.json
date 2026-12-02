@@ -1,11 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T04:46:00+00:00",
+  "actualizado": "2026-12-02T04:49:44+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 8,
-  "fuentes_ok": 76,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
-    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
