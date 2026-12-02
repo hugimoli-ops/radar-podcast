@@ -1,8 +1,8 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T08:15:19+00:00",
+  "actualizado": "2026-12-02T08:19:20+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 9,
+  "nuevas_en_esta_ronda": 7,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "PlayStation Blog": "TimeoutError: The read operation timed out",
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 7,
+    "enviados": 6,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 7,
+    "fotos": 6,
     "fotos_fallidas": 0
   }
 }
