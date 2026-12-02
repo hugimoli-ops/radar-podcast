@@ -1,16 +1,16 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T19:13:36+00:00",
+  "actualizado": "2026-12-02T19:18:14+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 12,
+  "nuevas_en_esta_ronda": 11,
   "fuentes_ok": 75,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
     "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "ScienceDaily": "TimeoutError: The read operation timed out"
+    "Trump en Truth Social (archivo trumpstruth.org)": "TimeoutError: The read operation timed out"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -18,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 12,
+    "enviados": 9,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 12,
+    "fotos": 9,
     "fotos_fallidas": 0
   }
 }
