@@ -1,18 +1,18 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T22:59:14+00:00",
+  "actualizado": "2026-12-02T23:02:52+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 4,
+  "nuevas_en_esta_ronda": 3,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 0,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 3,
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
