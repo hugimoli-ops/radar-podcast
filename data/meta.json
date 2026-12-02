@@ -1,26 +1,25 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-02T07:52:14+00:00",
+  "actualizado": "2026-12-02T07:55:58+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 6,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 7,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "ScienceDaily": "TimeoutError: The read operation timed out"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
     "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 1,
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 6,
+    "enviados": 4,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 6,
+    "fotos": 4,
     "fotos_fallidas": 0
   }
 }
