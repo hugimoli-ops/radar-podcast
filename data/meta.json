@@ -1,14 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-03T10:17:40+00:00",
+  "actualizado": "2026-12-03T10:21:30+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 10,
-  "fuentes_ok": 74,
+  "nuevas_en_esta_ronda": 7,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Google News: Real Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
     "peticiones": 1,
@@ -19,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 8,
+    "enviados": 6,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 8,
+    "fotos": 6,
     "fotos_fallidas": 0
   }
 }
