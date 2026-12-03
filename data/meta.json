@@ -1,16 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-03T22:00:41+00:00",
+  "actualizado": "2026-12-03T22:04:42+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 10,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 18,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "Hacker News (lo más votado)": "HTTPError: HTTP Error 502: Bad Gateway",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 2,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -18,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 14,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 10,
+    "fotos": 14,
     "fotos_fallidas": 0
   }
 }
