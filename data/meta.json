@@ -1,12 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-03T03:19:45+00:00",
+  "actualizado": "2026-12-03T03:23:18+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 2,
-  "fuentes_ok": 76,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
