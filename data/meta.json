@@ -1,8 +1,8 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-03T18:31:00+00:00",
+  "actualizado": "2026-12-03T18:34:46+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 9,
+  "nuevas_en_esta_ronda": 5,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 8,
+    "enviados": 2,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 8,
+    "fotos": 2,
     "fotos_fallidas": 0
   }
 }
