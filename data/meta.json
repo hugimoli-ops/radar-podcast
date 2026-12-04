@@ -1,6 +1,6 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T14:47:22+00:00",
+  "actualizado": "2026-12-04T14:51:10+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 8,
   "fuentes_ok": 76,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 6,
+    "enviados": 8,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n4-inversiones.png",
-    "fotos": 4,
-    "fotos_fallidas": 2
+    "ultimo_error": "",
+    "fotos": 8,
+    "fotos_fallidas": 0
   }
 }
