@@ -1,15 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T02:08:23+00:00",
+  "actualizado": "2026-12-04T02:12:03+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 2,
-  "fuentes_ok": 73,
+  "nuevas_en_esta_ronda": 3,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Real Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: lo que publican en X (Musk, Altman, Amodei, Huang)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
     "peticiones": 1,
@@ -20,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 2,
+    "enviados": 3,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 2,
+    "fotos": 3,
     "fotos_fallidas": 0
   }
 }
