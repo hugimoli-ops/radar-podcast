@@ -1,8 +1,8 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T15:07:20+00:00",
+  "actualizado": "2026-12-04T15:11:27+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 20,
+  "nuevas_en_esta_ronda": 19,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 19,
+    "enviados": 13,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n3-cine.png",
-    "fotos": 15,
-    "fotos_fallidas": 4
+    "ultimo_error": "",
+    "fotos": 13,
+    "fotos_fallidas": 0
   }
 }
