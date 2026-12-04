@@ -1,26 +1,26 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T11:34:23+00:00",
+  "actualizado": "2026-12-04T11:38:15+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 18,
+  "nuevas_en_esta_ronda": 13,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 1,
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 12,
+    "enviados": 9,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 12,
+    "fotos": 9,
     "fotos_fallidas": 0
   }
 }
