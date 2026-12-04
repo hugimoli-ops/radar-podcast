@@ -1,19 +1,16 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T06:31:38+00:00",
+  "actualizado": "2026-12-04T06:35:05+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 6,
-  "fuentes_ok": 72,
+  "nuevas_en_esta_ronda": 0,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
-    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump y mercados": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: movimientos extremos": "HTTPError: HTTP Error 429: Too Many Requests",
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "Google News: IA en España": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -21,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 0,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 0,
     "fotos_fallidas": 0
   }
 }
