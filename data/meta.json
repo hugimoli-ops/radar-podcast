@@ -1,14 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T14:12:19+00:00",
+  "actualizado": "2026-12-04T14:16:08+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 11,
-  "fuentes_ok": 74,
+  "nuevas_en_esta_ronda": 10,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
-    "Google News: salidas a bolsa (IPO)": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: movimientos extremos": "HTTPError: HTTP Error 429: Too Many Requests",
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: lo que publican en X (Musk, Altman, Amodei, Huang)": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -19,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 7,
     "errores": 0,
-    "ultimo_error": "",
-    "fotos": 10,
-    "fotos_fallidas": 0
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n1-zaragoza.png",
+    "fotos": 6,
+    "fotos_fallidas": 1
   }
 }
