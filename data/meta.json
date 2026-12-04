@@ -1,12 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T10:06:13+00:00",
+  "actualizado": "2026-12-04T10:09:58+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 9,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 11,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "The Decoder": "URLError: <urlopen error timed out>",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
@@ -18,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 8,
+    "enviados": 10,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 8,
+    "fotos": 10,
     "fotos_fallidas": 0
   }
 }
