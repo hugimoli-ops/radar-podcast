@@ -1,19 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T12:00:42+00:00",
+  "actualizado": "2026-12-04T12:05:03+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 7,
-  "fuentes_ok": 72,
+  "nuevas_en_esta_ronda": 13,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "Hacker News (lo más votado)": "RemoteDisconnected: Remote end closed connection without response",
-    "Heraldo (Zaragoza)": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Forbes (startups y millonarios)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 2,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -21,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 11,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 11,
     "fotos_fallidas": 0
   }
 }
