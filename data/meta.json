@@ -1,13 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-04T18:43:02+00:00",
+  "actualizado": "2026-12-04T18:47:17+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 6,
+  "fuentes_ok": 73,
   "fuentes_fallidas": {
-    "Google News: salidas a bolsa (IPO)": "HTTPError: HTTP Error 429: Too Many Requests",
     "Crunchbase News": "HTTPError: HTTP Error 403: Forbidden",
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "Heraldo (Zaragoza)": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: Unizar": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
