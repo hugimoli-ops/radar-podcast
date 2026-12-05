@@ -1,18 +1,23 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-05T08:46:35+00:00",
+  "actualizado": "2026-12-05T08:50:12+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 3,
-  "fuentes_ok": 73,
+  "nuevas_en_esta_ronda": 1,
+  "fuentes_ok": 68,
   "fuentes_fallidas": {
-    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: becas y PAU": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Casa Blanca": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News: Trump y mercados": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News: salidas a bolsa (IPO)": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News: activistas y participaciones": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google DeepMind": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News: incidentes de IA": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News: planes en Zaragoza": "HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 503: Service Unavailable",
+    "ESPN": "HTTPError: HTTP Error 503: Service Unavailable",
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -20,10 +25,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 2,
+    "enviados": 0,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 2,
+    "fotos": 0,
     "fotos_fallidas": 0
   }
 }
