@@ -1,25 +1,25 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-05T17:59:53+00:00",
+  "actualizado": "2026-12-05T18:04:39+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 280,
+  "nuevas_en_esta_ronda": 59,
   "fuentes_ok": 77,
   "fuentes_fallidas": {
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 4,
+    "peticiones": 3,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 80,
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 41,
+    "enviados": 30,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n5-inversiones.png",
-    "fotos": 39,
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n2-politica.png",
+    "fotos": 29,
     "fotos_fallidas": 1
   }
 }
