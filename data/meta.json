@@ -1,31 +1,25 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-06T14:02:08+00:00",
+  "actualizado": "2026-12-06T16:26:39+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 3,
-  "fuentes_ok": 71,
+  "nuevas_en_esta_ronda": 125,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Google News: movimientos extremos": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Hacker News (lo más votado)": "URLError: <urlopen error timed out>",
-    "Google DeepMind": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Anthropic y Claude": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found",
-    "Google News: becas y PAU": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 4,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 0,
+    "traducidas": 76,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 2,
+    "enviados": 41,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 2,
+    "fotos": 40,
     "fotos_fallidas": 0
   }
 }
