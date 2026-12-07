@@ -1,14 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-07T13:26:43+00:00",
+  "actualizado": "2026-12-07T13:30:38+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 72,
+  "nuevas_en_esta_ronda": 10,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: IA en España": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests",
     "ESA": "HTTPError: HTTP Error 404: Not Found",
     "Google News: grados nuevos": "HTTPError: HTTP Error 429: Too Many Requests"
   },
@@ -21,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 3,
+    "enviados": 6,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 3,
+    "fotos": 6,
     "fotos_fallidas": 0
   }
 }
