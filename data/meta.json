@@ -1,13 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-07T04:15:08+00:00",
+  "actualizado": "2026-12-07T04:18:59+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 2,
+  "nuevas_en_esta_ronda": 5,
   "fuentes_ok": 75,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: OPV y salida a bolsa": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "ESA": "TimeoutError: The read operation timed out",
+    "Google News: Unizar": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -18,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 1,
+    "enviados": 3,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 1,
+    "fotos": 3,
     "fotos_fallidas": 0
   }
 }
