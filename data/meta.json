@@ -1,15 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-07T18:34:49+00:00",
+  "actualizado": "2026-12-07T18:38:26+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 18,
+  "nuevas_en_esta_ronda": 6,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 16,
+    "enviados": 4,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 16,
+    "fotos": 4,
     "fotos_fallidas": 0
   }
 }
