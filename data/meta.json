@@ -1,11 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-07T07:12:07+00:00",
+  "actualizado": "2026-12-07T07:15:46+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 8,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 4,
+  "fuentes_ok": 72,
   "fuentes_fallidas": {
+    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Heraldo (Zaragoza)": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
     "ESA": "HTTPError: HTTP Error 404: Not Found"
   },
   "ia": {
@@ -17,10 +21,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 5,
+    "enviados": 2,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 5,
+    "fotos": 2,
     "fotos_fallidas": 0
   }
 }
