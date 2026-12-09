@@ -1,8 +1,8 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-08T15:53:53+00:00",
+  "actualizado": "2026-12-09T01:32:03+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 477,
+  "nuevas_en_esta_ronda": 484,
   "fuentes_ok": 75,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -19,8 +19,8 @@
   },
   "telegram": {
     "enviados": 41,
-    "errores": 1,
-    "ultimo_error": "sendMessage URLError: <urlopen error [Errno 104] Connection reset by peer>  · ",
+    "errores": 0,
+    "ultimo_error": "",
     "fotos": 40,
     "fotos_fallidas": 0
   }
