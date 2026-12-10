@@ -1,13 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-09T13:35:46+00:00",
+  "actualizado": "2026-12-10T04:35:22+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 502,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 549,
+  "fuentes_ok": 73,
   "fuentes_fallidas": {
+    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "IGN": "ParseError: syntax error: line 1, column 0",
-    "ESA": "HTTPError: HTTP Error 404: Not Found"
+    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests",
+    "ESA": "HTTPError: HTTP Error 404: Not Found",
+    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 4,
@@ -18,7 +20,7 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 42,
+    "enviados": 41,
     "errores": 0,
     "ultimo_error": "",
     "fotos": 40,
