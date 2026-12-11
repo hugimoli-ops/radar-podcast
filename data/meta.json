@@ -1,11 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-10T20:08:49+00:00",
+  "actualizado": "2026-12-11T10:17:41+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 695,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 527,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 4,
@@ -16,7 +17,7 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 42,
+    "enviados": 41,
     "errores": 0,
     "ultimo_error": "",
     "fotos": 40,
