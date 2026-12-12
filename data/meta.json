@@ -1,12 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-12T03:32:04+00:00",
+  "actualizado": "2026-12-12T18:54:46+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 602,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 479,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "NASA": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 4,
@@ -17,7 +16,7 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 41,
+    "enviados": 42,
     "errores": 0,
     "ultimo_error": "",
     "fotos": 40,
