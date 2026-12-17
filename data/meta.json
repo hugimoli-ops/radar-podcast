@@ -1,12 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-17T22:27:14+00:00",
+  "actualizado": "2026-12-17T22:31:24+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 4,
+  "nuevas_en_esta_ronda": 9,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: salidas a bolsa (IPO)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Hacker News (lo más votado)": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 2,
+    "enviados": 9,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 2,
+    "fotos": 9,
     "fotos_fallidas": 0
   }
 }
