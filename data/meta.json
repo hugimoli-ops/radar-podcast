@@ -1,15 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-17T20:09:34+00:00",
+  "actualizado": "2026-12-17T20:13:27+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 67,
+  "nuevas_en_esta_ronda": 16,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Hacker News (lo más votado)": "URLError: <urlopen error timed out>"
+    "Google News: activistas y participaciones": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 3,
+    "peticiones": 2,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 24,
+    "enviados": 12,
     "errores": 0,
-    "ultimo_error": "",
-    "fotos": 24,
-    "fotos_fallidas": 0
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n2-emprendimiento.png",
+    "fotos": 11,
+    "fotos_fallidas": 1
   }
 }
