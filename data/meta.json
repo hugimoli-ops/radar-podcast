@@ -1,11 +1,19 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-18T20:58:52+00:00",
+  "actualizado": "2026-12-18T21:04:00+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 77,
+  "fuentes_ok": 69,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: movimientos extremos": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: activistas y participaciones": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: planes en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: fichajes": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: cartas (TCG)": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
