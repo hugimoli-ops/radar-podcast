@@ -1,16 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-18T12:32:14+00:00",
+  "actualizado": "2026-12-18T12:36:22+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 72,
+  "nuevas_en_esta_ronda": 10,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump y mercados": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: OPV y salida a bolsa": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google DeepMind": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Real Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: becas y PAU": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Hacker News (lo más votado)": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
@@ -21,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 10,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 10,
     "fotos_fallidas": 0
   }
 }
