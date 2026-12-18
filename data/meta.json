@@ -1,14 +1,20 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-18T01:13:43+00:00",
+  "actualizado": "2026-12-18T01:17:05+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 2,
+  "fuentes_ok": 71,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Fortune": "HTTPError: HTTP Error 403: Forbidden",
+    "Hugging Face": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Xataka": "HTTPError: HTTP Error 403: Forbidden",
+    "Espinof": "HTTPError: HTTP Error 403: Forbidden",
+    "Hypebeast": "HTTPError: HTTP Error 403: Forbidden",
+    "PlayStation Blog": "HTTPError: HTTP Error 403: Forbidden"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -16,10 +22,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 0,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 0,
     "fotos_fallidas": 0
   }
 }
