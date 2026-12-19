@@ -1,13 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-19T02:23:11+00:00",
+  "actualizado": "2026-12-19T02:26:47+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 3,
-  "fuentes_ok": 75,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "El Referente": "HTTPError: HTTP Error 403: Forbidden",
-    "The Decoder": "URLError: <urlopen error timed out>"
+    "NASA": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
