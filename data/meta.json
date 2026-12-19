@@ -1,6 +1,6 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-19T17:45:26+00:00",
+  "actualizado": "2026-12-19T17:49:08+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 3,
   "fuentes_ok": 77,
@@ -18,7 +18,7 @@
   "telegram": {
     "enviados": 2,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n3-cine.png",
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n4-politica.png",
     "fotos": 1,
     "fotos_fallidas": 1
   }
