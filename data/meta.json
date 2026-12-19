@@ -1,11 +1,10 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-19T23:25:42+00:00",
+  "actualizado": "2026-12-19T23:29:24+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 76,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Reserva Federal": "HTTPError: HTTP Error 404: Not Found",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
