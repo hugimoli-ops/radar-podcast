@@ -1,13 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-19T17:05:31+00:00",
+  "actualizado": "2026-12-19T17:09:05+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 9,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 5,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: activistas y participaciones": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: IA en España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -19,9 +17,9 @@
   },
   "telegram": {
     "enviados": 4,
-    "errores": 1,
-    "ultimo_error": "sendMessage URLError: <urlopen error [Errno 104] Connection reset by peer>  · ",
-    "fotos": 2,
-    "fotos_fallidas": 3
+    "errores": 0,
+    "ultimo_error": "",
+    "fotos": 4,
+    "fotos_fallidas": 0
   }
 }
