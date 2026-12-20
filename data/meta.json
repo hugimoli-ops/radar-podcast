@@ -1,12 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-20T18:51:03+00:00",
+  "actualizado": "2026-12-20T18:55:13+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
+  "nuevas_en_esta_ronda": 6,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: cartas (TCG)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "The Decoder": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
