@@ -1,14 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-20T21:01:52+00:00",
+  "actualizado": "2026-12-20T21:05:33+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 2,
-  "fuentes_ok": 74,
+  "nuevas_en_esta_ronda": 7,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google DeepMind": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Real Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: cartas (TCG)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -19,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 2,
+    "enviados": 5,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 2,
+    "fotos": 5,
     "fotos_fallidas": 0
   }
 }
