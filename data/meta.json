@@ -1,12 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-20T12:00:41+00:00",
+  "actualizado": "2026-12-20T12:04:17+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
+  "nuevas_en_esta_ronda": 3,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Hacker News (lo más votado)": "URLError: <urlopen error timed out>"
+    "NASA": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 5,
+    "enviados": 2,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 5,
+    "fotos": 2,
     "fotos_fallidas": 0
   }
 }
