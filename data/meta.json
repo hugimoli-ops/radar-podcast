@@ -1,16 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-21T02:41:44+00:00",
+  "actualizado": "2026-12-21T02:45:49+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 3,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Hacker News (lo más votado)": "HTTPError: HTTP Error 502: Bad Gateway",
-    "NASA": "HTTPError: HTTP Error 429: Too Many Requests"
+    "The Decoder": "URLError: <urlopen error timed out>"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -18,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 3,
+    "enviados": 0,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 3,
+    "fotos": 0,
     "fotos_fallidas": 0
   }
 }
