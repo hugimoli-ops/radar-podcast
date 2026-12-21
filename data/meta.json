@@ -1,29 +1,26 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-21T08:31:34+00:00",
+  "actualizado": "2026-12-21T08:35:33+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 73,
+  "nuevas_en_esta_ronda": 12,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "The Information (titulares)": "HTTPError: HTTP Error 429: Too Many Requests",
-    "El Referente": "HTTPError: HTTP Error 403: Forbidden",
-    "The Decoder": "URLError: <urlopen error timed out>",
-    "Google News: lo que publican en X (Musk, Altman, Amodei, Huang)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Google News: famosos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 1,
-    "errores": 1,
-    "ultimo_error": "ValueError: gemini-3.5-flash-lite: respuesta rara: {\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"{\\\"noticias\\\": [{\\\"id\\\": \\\"1cfa95aa6edabae5\\\", \\\"titulo\\\": \\\"Aumenta la presi\\\\u00 | gemini-flash-lite-latest: HTTP Error 503: Service Unavailable [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n] | gemini-3.5-flash: HTTP Error 50",
-    "traducidas": 4,
+    "peticiones": 2,
+    "errores": 0,
+    "ultimo_error": "",
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 12,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 12,
     "fotos_fallidas": 0
   }
 }
