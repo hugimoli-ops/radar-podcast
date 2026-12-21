@@ -1,10 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-21T21:17:28+00:00",
+  "actualizado": "2026-12-21T21:21:18+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 7,
-  "fuentes_ok": 77,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
+    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Casa Blanca": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
