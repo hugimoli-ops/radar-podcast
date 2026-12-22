@@ -1,11 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-22T01:58:57+00:00",
+  "actualizado": "2026-12-22T02:02:45+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 6,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 11,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Hacker News (lo más votado)": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "ia": {
     "peticiones": 1,
@@ -16,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 8,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 8,
     "fotos_fallidas": 0
   }
 }
