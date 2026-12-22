@@ -1,8 +1,8 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-22T17:11:06+00:00",
+  "actualizado": "2026-12-22T17:15:01+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 15,
+  "nuevas_en_esta_ronda": 11,
   "fuentes_ok": 77,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -16,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 8,
     "errores": 0,
-    "ultimo_error": "",
-    "fotos": 10,
-    "fotos_fallidas": 0
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n4-deportes.png",
+    "fotos": 7,
+    "fotos_fallidas": 1
   }
 }
