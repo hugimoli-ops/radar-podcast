@@ -1,12 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-22T01:07:36+00:00",
+  "actualizado": "2026-12-22T01:11:18+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 8,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 1,
+  "fuentes_ok": 73,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: OPV y salida a bolsa": "HTTPError: HTTP Error 429: Too Many Requests"
+    "ESPN": "HTTPError: HTTP Error 429: Too Many Requests",
+    "NASA": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: Unizar": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: lo que publican en X (Musk, Altman, Amodei, Huang)": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -17,10 +20,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 6,
-    "errores": 0,
-    "ultimo_error": "",
-    "fotos": 6,
-    "fotos_fallidas": 0
+    "enviados": 0,
+    "errores": 1,
+    "ultimo_error": "sendMessage HTTPError: HTTP Error 429: Too Many Requests {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 5\",\"parameters\":{\"retry_after\":5}} · ",
+    "fotos": 0,
+    "fotos_fallidas": 1
   }
 }
