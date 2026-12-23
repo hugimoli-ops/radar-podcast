@@ -1,15 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-23T11:03:13+00:00",
+  "actualizado": "2026-12-23T11:07:40+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 12,
+  "nuevas_en_esta_ronda": 25,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "Reserva Federal": "HTTPError: HTTP Error 404: Not Found",
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "NASA": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 2,
+    "peticiones": 3,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 11,
+    "enviados": 25,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 11,
+    "fotos": 25,
     "fotos_fallidas": 0
   }
 }
