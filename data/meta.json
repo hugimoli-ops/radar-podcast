@@ -1,14 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-23T13:07:29+00:00",
+  "actualizado": "2026-12-23T13:11:10+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 12,
-  "fuentes_ok": 74,
+  "nuevas_en_esta_ronda": 7,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: incidentes de IA": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: cartas (TCG)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "The Information (titulares)": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Heraldo (Zaragoza)": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -19,10 +18,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 4,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n2-deportes.png",
-    "fotos": 9,
-    "fotos_fallidas": 1
+    "ultimo_error": "",
+    "fotos": 4,
+    "fotos_fallidas": 0
   }
 }
