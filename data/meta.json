@@ -1,12 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-23T03:56:08+00:00",
+  "actualizado": "2026-12-23T04:00:12+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 2,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 4,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "The Decoder": "URLError: <urlopen error timed out>"
+    "The Decoder": "URLError: <urlopen error timed out>",
+    "VGC": "HTTPError: HTTP Error 403: Forbidden"
   },
   "ia": {
     "peticiones": 1,
