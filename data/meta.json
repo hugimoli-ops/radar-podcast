@@ -1,25 +1,26 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-23T11:21:20+00:00",
+  "actualizado": "2026-12-23T11:25:41+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 9,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 5,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "The Decoder": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 1,
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 9,
+    "enviados": 4,
     "errores": 0,
-    "ultimo_error": "",
-    "fotos": 9,
-    "fotos_fallidas": 0
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n2-politica.png",
+    "fotos": 3,
+    "fotos_fallidas": 1
   }
 }
