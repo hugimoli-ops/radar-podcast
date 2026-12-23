@@ -1,13 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-23T14:44:52+00:00",
+  "actualizado": "2026-12-23T14:49:10+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 15,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 10,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: OPV y salida a bolsa": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: incidentes de IA": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -18,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 8,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 10,
+    "fotos": 8,
     "fotos_fallidas": 0
   }
 }
