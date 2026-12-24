@@ -1,16 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-24T12:01:27+00:00",
+  "actualizado": "2026-12-24T12:05:11+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 7,
-  "fuentes_ok": 72,
+  "nuevas_en_esta_ronda": 8,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump y mercados": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Real Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "NASA": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -23,8 +18,8 @@
   "telegram": {
     "enviados": 6,
     "errores": 0,
-    "ultimo_error": "",
-    "fotos": 6,
-    "fotos_fallidas": 0
+    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n2-cine.png",
+    "fotos": 5,
+    "fotos_fallidas": 1
   }
 }
