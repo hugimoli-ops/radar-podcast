@@ -1,13 +1,14 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-24T13:32:28+00:00",
+  "actualizado": "2026-12-24T13:36:35+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 6,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 7,
+  "fuentes_ok": 74,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: activistas y participaciones": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests"
+    "TechCrunch": "RemoteDisconnected: Remote end closed connection without response",
+    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
+    "The Decoder": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
