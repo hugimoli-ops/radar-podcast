@@ -1,12 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-25T03:40:21+00:00",
+  "actualizado": "2026-12-25T03:44:15+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 3,
+  "nuevas_en_esta_ronda": 2,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "The Decoder": "URLError: <urlopen error timed out>"
+    "Hacker News (lo más votado)": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
@@ -17,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 1,
+    "enviados": 2,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n1-otros.png",
-    "fotos": 0,
-    "fotos_fallidas": 1
+    "ultimo_error": "",
+    "fotos": 2,
+    "fotos_fallidas": 0
   }
 }
