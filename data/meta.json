@@ -1,11 +1,13 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-27T04:13:07+00:00",
+  "actualizado": "2026-12-27T04:17:13+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 77,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "VGC": "HTTPError: HTTP Error 403: Forbidden",
+    "ESA": "TimeoutError: The read operation timed out"
   },
   "ia": {
     "peticiones": 1,
