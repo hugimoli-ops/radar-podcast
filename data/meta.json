@@ -1,12 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-28T18:04:15+00:00",
+  "actualizado": "2026-12-28T18:08:18+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 7,
   "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google IA (blog)": "HTTPError: HTTP Error 500: Internal Server Error"
+    "PlayStation Blog": "TimeoutError: The read operation timed out"
   },
   "ia": {
     "peticiones": 1,
