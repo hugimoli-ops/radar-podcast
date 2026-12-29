@@ -1,15 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-29T03:56:10+00:00",
+  "actualizado": "2026-12-29T04:00:14+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 3,
-  "fuentes_ok": 73,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "Casa Blanca": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: famosos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "The Decoder": "URLError: <urlopen error timed out>"
   },
   "ia": {
     "peticiones": 1,
