@@ -1,25 +1,26 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-29T04:04:00+00:00",
+  "actualizado": "2026-12-29T04:44:57+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 10,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 46,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "The Decoder": "URLError: <urlopen error timed out>"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 4,
     "errores": 0,
     "ultimo_error": "",
-    "traducidas": 0,
+    "traducidas": 1,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 8,
+    "enviados": 41,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 8,
+    "fotos": 40,
     "fotos_fallidas": 0
   }
 }
