@@ -1,16 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-29T16:07:47+00:00",
+  "actualizado": "2026-12-29T16:11:58+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 10,
-  "fuentes_ok": 72,
+  "nuevas_en_esta_ronda": 12,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: OPV y salida a bolsa": "HTTPError: HTTP Error 429: Too Many Requests",
-    "The Information (titulares)": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: fichajes": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -23,8 +18,8 @@
   "telegram": {
     "enviados": 8,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n4-politica.png",
-    "fotos": 7,
-    "fotos_fallidas": 1
+    "ultimo_error": "",
+    "fotos": 8,
+    "fotos_fallidas": 0
   }
 }
