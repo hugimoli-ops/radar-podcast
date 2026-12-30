@@ -1,11 +1,15 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-30T02:27:54+00:00",
+  "actualizado": "2026-12-30T02:31:56+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 1,
-  "fuentes_ok": 77,
+  "nuevas_en_esta_ronda": 6,
+  "fuentes_ok": 73,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: Trump y mercados": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: Anthropic y Claude": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: lo que publican en X (Musk, Altman, Amodei, Huang)": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -16,10 +20,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 1,
+    "enviados": 6,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 1,
+    "fotos": 6,
     "fotos_fallidas": 0
   }
 }
