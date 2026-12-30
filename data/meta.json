@@ -1,29 +1,26 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-30T02:41:16+00:00",
+  "actualizado": "2026-12-30T02:44:56+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 3,
-  "fuentes_ok": 73,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: movimientos extremos": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: planes en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
-    "errores": 1,
-    "ultimo_error": "ValueError: gemini-3.5-flash-lite: respuesta rara: {\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"{\\\"noticias\\\": [{\\\"id\\\": \\\"b031b7cb7d64dea1\\\", \\\"titulo\\\": \\\"\\\\u00bfLa posible sal | gemini-flash-lite-latest: respuesta rara: {\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"{\\\"noticias\\\": [{\\\"id\\\": \\\"b031b7cb7d64dea1\\\", \\\"titulo\\\": \\\"\\\\u00bfLa posible sal | gemini-3.5-flash: HTTP Error 429: Too Many Requests [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"",
-    "traducidas": 3,
+    "errores": 0,
+    "ultimo_error": "",
+    "traducidas": 0,
     "error_traductor": "",
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 3,
+    "enviados": 2,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 3,
+    "fotos": 2,
     "fotos_fallidas": 0
   }
 }
