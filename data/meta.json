@@ -1,15 +1,23 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-31T13:37:40+00:00",
+  "actualizado": "2026-12-31T13:41:04+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 11,
-  "fuentes_ok": 76,
+  "nuevas_en_esta_ronda": 1,
+  "fuentes_ok": 68,
   "fuentes_fallidas": {
-    "Casa Blanca": "HTTPError: HTTP Error 429: Too Many Requests",
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: OPV y salida a bolsa": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google DeepMind": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: planes en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: famosos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: fichajes": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
-    "peticiones": 1,
+    "peticiones": 0,
     "errores": 0,
     "ultimo_error": "",
     "traducidas": 0,
@@ -17,10 +25,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 10,
+    "enviados": 0,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 10,
+    "fotos": 0,
     "fotos_fallidas": 0
   }
 }
