@@ -1,14 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2026-12-31T06:29:58+00:00",
+  "actualizado": "2026-12-31T06:33:42+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 1,
-  "fuentes_ok": 74,
+  "nuevas_en_esta_ronda": 3,
+  "fuentes_ok": 77,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google DeepMind": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: incidentes de IA": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: planes en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
@@ -19,10 +16,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 1,
+    "enviados": 2,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 101] Network is unreachable>  · n2-estudios.png",
-    "fotos": 0,
-    "fotos_fallidas": 1
+    "ultimo_error": "",
+    "fotos": 2,
+    "fotos_fallidas": 0
   }
 }
