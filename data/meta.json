@@ -1,13 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-01T03:36:07+00:00",
+  "actualizado": "2027-01-01T03:39:28+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 1,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 2,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Variety": "HTTPError: HTTP Error 403: Forbidden",
-    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Variety": "HTTPError: HTTP Error 403: Forbidden"
   },
   "ia": {
     "peticiones": 0,
