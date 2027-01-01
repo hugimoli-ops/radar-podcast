@@ -1,14 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-01T17:21:05+00:00",
+  "actualizado": "2027-01-01T17:24:47+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 8,
-  "fuentes_ok": 74,
+  "nuevas_en_esta_ronda": 10,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245",
-    "Google News: grados nuevos": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: lo que publican en X (Musk, Altman, Amodei, Huang)": "HTTPError: HTTP Error 429: Too Many Requests"
+    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
   "ia": {
     "peticiones": 1,
@@ -21,8 +19,8 @@
   "telegram": {
     "enviados": 7,
     "errores": 0,
-    "ultimo_error": "sendPhoto URLError: <urlopen error [Errno 104] Connection reset by peer>  · n4-zaragoza.png",
-    "fotos": 6,
-    "fotos_fallidas": 1
+    "ultimo_error": "",
+    "fotos": 7,
+    "fotos_fallidas": 0
   }
 }
