@@ -1,11 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-01T01:27:47+00:00",
+  "actualizado": "2027-01-01T01:31:19+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 77,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests"
+    "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
+    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "ia": {
     "peticiones": 1,
