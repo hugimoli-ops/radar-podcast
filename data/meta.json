@@ -1,18 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-01T09:02:12+00:00",
+  "actualizado": "2027-01-01T09:06:03+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 70,
+  "nuevas_en_esta_ronda": 9,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "Casa Blanca": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Anthropic y Claude": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: famosos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump publica en Truth Social": "HTTPError: HTTP Error 429: Too Many Requests"
+    "Hacker News (lo más votado)": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "ia": {
     "peticiones": 1,
@@ -23,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 3,
+    "enviados": 8,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 3,
+    "fotos": 8,
     "fotos_fallidas": 0
   }
 }
