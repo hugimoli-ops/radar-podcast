@@ -1,10 +1,11 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-02T00:32:39+00:00",
+  "actualizado": "2027-01-02T00:36:10+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 1,
-  "fuentes_ok": 76,
+  "fuentes_ok": 75,
   "fuentes_fallidas": {
+    "Casa Blanca": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
     "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
