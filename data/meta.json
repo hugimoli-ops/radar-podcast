@@ -1,13 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-02T02:56:22+00:00",
+  "actualizado": "2027-01-02T02:59:59+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 5,
-  "fuentes_ok": 75,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245",
-    "Google News: streetwear y pop-ups": "HTTPError: HTTP Error 429: Too Many Requests"
+    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
   "ia": {
     "peticiones": 1,
