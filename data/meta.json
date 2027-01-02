@@ -1,16 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-02T07:11:07+00:00",
+  "actualizado": "2027-01-02T07:14:38+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 1,
-  "fuentes_ok": 72,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "Yahoo Finance": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Casa Blanca": "HTTPError: HTTP Error 429: Too Many Requests",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: compras de empresas": "HTTPError: HTTP Error 429: Too Many Requests",
-    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245",
-    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
   "ia": {
     "peticiones": 1,
