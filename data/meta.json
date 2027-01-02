@@ -1,15 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-02T09:06:21+00:00",
+  "actualizado": "2027-01-02T09:09:50+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 7,
-  "fuentes_ok": 73,
+  "nuevas_en_esta_ronda": 2,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245",
-    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: famosos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "ESPN": "HTTPError: HTTP Error 429: Too Many Requests"
+    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
   "ia": {
     "peticiones": 1,
@@ -20,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 7,
+    "enviados": 1,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 7,
+    "fotos": 1,
     "fotos_fallidas": 0
   }
 }
