@@ -1,11 +1,10 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-02T01:48:12+00:00",
+  "actualizado": "2027-01-02T01:51:56+00:00",
   "noticias": 2500,
-  "nuevas_en_esta_ronda": 1,
-  "fuentes_ok": 75,
+  "nuevas_en_esta_ronda": 0,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
-    "Reserva Federal": "HTTPError: HTTP Error 404: Not Found",
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
     "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
