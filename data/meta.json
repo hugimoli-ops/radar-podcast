@@ -1,21 +1,12 @@
 {
   "bot": "radarpodcast_bot",
-  "actualizado": "2027-01-02T08:02:02+00:00",
+  "actualizado": "2027-01-02T08:05:34+00:00",
   "noticias": 2500,
   "nuevas_en_esta_ronda": 4,
-  "fuentes_ok": 67,
+  "fuentes_ok": 76,
   "fuentes_fallidas": {
     "CoinDesk": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Trump y mercados": "HTTPError: HTTP Error 429: Too Many Requests",
-    "The Information (titulares)": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: Anthropic y Claude": "HTTPError: HTTP Error 429: Too Many Requests",
-    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245",
-    "Google News: IA en España": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: El Periódico de Aragón": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: vivienda y leyes": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: conciertos en Zaragoza": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: giras en España": "HTTPError: HTTP Error 429: Too Many Requests",
-    "Google News: portada España": "HTTPError: HTTP Error 429: Too Many Requests"
+    "MIT Technology Review": "ParseError: not well-formed (invalid token): line 262, column 245"
   },
   "ia": {
     "peticiones": 1,
@@ -26,10 +17,10 @@
     "clave": "sí"
   },
   "telegram": {
-    "enviados": 4,
+    "enviados": 2,
     "errores": 0,
     "ultimo_error": "",
-    "fotos": 4,
+    "fotos": 2,
     "fotos_fallidas": 0
   }
 }
